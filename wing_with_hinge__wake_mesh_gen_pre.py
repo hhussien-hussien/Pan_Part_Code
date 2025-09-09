@@ -12,6 +12,8 @@ def  wing_with_hinge__wake_mesh_gen_pre(const_wing_data, const_wake_data, wing_d
     # rr2d = readmatrix("NACA0012_DUST1.xlsx")
     # this function returns the 2-D coorindates for the aerofoil data imported
 
+    print("Hi!!")
+
     # now we generate the wake_data panels 
     [rr2d_wake] = wake_gen(rr2d, const_wake_data.chord, const_wake_data.nChordPanels) 
 
